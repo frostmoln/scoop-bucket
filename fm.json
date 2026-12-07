@@ -1,12 +1,12 @@
 {
-    "version": "0.138.0",
+    "version": "0.139.0",
     "architecture": {
         "64bit": {
-            "url": "https://get.frostmoln.cloud/cli/v0.138.0/fm-0.138.0-windows-amd64.zip",
+            "url": "https://get.frostmoln.cloud/cli/v0.139.0/fm-0.139.0-windows-amd64.zip",
             "bin": [
                 "fm.exe"
             ],
-            "hash": "38090d96c8ae1def6a05088f7165d83861fa2bea9588cbf9d399838feae0f559"
+            "hash": "96cbbaa7be18b4955731043f6e9521ab45f665f1693fadefdf884eca8b4b26a5"
         }
     },
     "homepage": "https://frostmoln.cloud",
